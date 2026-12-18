@@ -1,0 +1,14 @@
+
+# Backup WordPress
+app/public/wp-content/ai1wm-backups/
+app/public/wp-content/duplicator-backups/
+
+# Backup WordPress
+**/wp-content/ai1wm-backups/
+**/wp-content/duplicator-backups/
+
+biliard/wp-content/ai1wm-backups/
+biliard/wp-content/duplicator-backups/
+
+# Configurazione locale Continue (chiavi API)
+**/.continue/

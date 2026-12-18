@@ -1,0 +1,147 @@
+/*
+Theme Name: Luxury DTC Child
+Theme URI: https://drinkzoi.co
+Description: Custom high-performance luxury DTC child theme with Lenis, GSAP ScrollTrigger, and Tailwind CSS.
+Author: Antigravity Engineering
+Template: astra
+Version: 1.0.0
+Text Domain: luxury-dtc-child
+*/
+
+/* Swup Transition & Top Progress Bar */
+html.is-animating .transition-swup {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.35s cubic-bezier(0.25, 1, 0.5, 1), transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.transition-swup {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.45s cubic-bezier(0.25, 1, 0.5, 1), transform 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: opacity, transform;
+}
+
+/* Swup Progress Plugin Bar */
+.swup-progress-bar {
+  height: 2.5px !important;
+  background: linear-gradient(90deg, #10b981, #06b6d4, #34d399) !important;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.7);
+  z-index: 99999 !important;
+}
+
+/* Custom Magnetic Cursor */
+@media (hover: none) and (pointer: coarse) {
+  #luxury-custom-cursor {
+    display: none !important;
+  }
+}
+
+/* Curtain-Reveal Sticky Layout */
+#main-content-curtain-wrapper {
+  position: relative;
+  z-index: 10;
+  background-color: #ffffff;
+  box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.1);
+}
+
+#luxury-curtain-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 0;
+}
+
+/* Hide Default Parent Theme Header/Footer across all pages in favor of BilliardSystem Floating Pill & Curtain Footer */
+header#masthead,
+footer#colophon,
+.ast-header-breadcrumb {
+  display: none !important;
+}
+
+body,
+body.home,
+body.page-template-template-homepage {
+  background-color: #f4f6fa !important;
+  color: #111827 !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body h1,
+body h2,
+body h3,
+body h4,
+body input,
+body select,
+body textarea,
+body button {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* Override Astra parent theme input/select padding & focus color */
+input.biliard-input {
+  padding-left: 2.75rem !important;
+  color: #0f295c !important;
+  background-color: #f4f6fa !important;
+}
+
+input.biliard-input:focus {
+  color: #0f295c !important;
+  background-color: #ffffff !important;
+  border-color: #1452b8 !important;
+}
+
+select.biliard-select {
+  color: #0f295c !important;
+  background-color: #f4f6fa !important;
+}
+
+select.biliard-select:focus {
+  color: #0f295c !important;
+  background-color: #ffffff !important;
+  border-color: #1452b8 !important;
+}
+
+select.biliard-select option {
+  color: #0f295c !important;
+  background-color: #ffffff !important;
+}
+
+/* Protect iPhone carousel dots & arrow buttons from Astra default button padding */
+#iphone-dots button {
+  padding: 0 !important;
+  min-height: 0 !important;
+  min-width: 0 !important;
+  border: none !important;
+  line-height: 1 !important;
+  box-shadow: none !important;
+}
+
+#iphone-prev-btn,
+#iphone-next-btn {
+  padding: 0.25rem !important;
+  min-height: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Force Astra to Full Width & Hide Sidebar on all pages */
+.site-content,
+.ast-container,
+#primary {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: block !important;
+}
+
+#secondary {
+  display: none !important;
+}
+
+
+
+
